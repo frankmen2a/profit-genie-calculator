@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profit Genie Calculator - Real estate investment calculator for analyzing deals">
+    <meta name="keywords" content="real estate calculator, investment calculator, profit calculator, deal analysis">
+    <title>Profit Genie Calculator</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#34495e" />
+    <!-- jsPDF Library for PDF Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Profit Genie Calculator</h1>
+        <div class="theme-toggle-container">
+            <span>Light</span>
+            <label class="switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span>Dark</span>
+        </div>
+    </header>
+    
+    <div class="tabs">
+        <button class="tab-button active" data-tab="buying-tab">Buying</button>
+        <button class="tab-button" data-tab="selling-of-tab">Owner Finance</button>
+        <button class="tab-button" data-tab="selling-outright-tab">Selling Outright</button>
+        <button class="tab-button" data-tab="lease-option-tab">Lease Option</button>
+        <button class="tab-button" data-tab="sandwich-lease-option-tab">Sandwich LO</button>
+        <button class="tab-button" data-tab="of-extra-principal-tab">Owner Finance with Extra Principal</button>
+        <button class="tab-button" data-tab="amortization-tab">Amortization</button>
+    </div>
+    
+    <div class="tab-content">
+        <!-- Buying Tab -->
+        <div id="buying-tab" class="tab-pane active">
+            <div id="dynamic-buying-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Owner Finance Tab -->
+        <div id="selling-of-tab" class="tab-pane">
+            <h1>Owner Finance</h1>
+            <div id="dynamic-selling-of-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Selling Outright Tab -->
+        <div id="selling-outright-tab" class="tab-pane">
+            <h1>Selling Outright</h1>
+            <div id="dynamic-selling-outright-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Lease Option Tab -->
+        <div id="lease-option-tab" class="tab-pane">
+            <h1>Lease Option</h1>
+            <div id="dynamic-lease-option-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Sandwich LO Tab -->
+        <div id="sandwich-lease-option-tab" class="tab-pane">
+            <h1>Sandwich LO</h1>
+            <div id="dynamic-sandwich-lease-option-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- OFEP Tab -->
+        <div id="of-extra-principal-tab" class="tab-pane">
+            <h1>Owner Finance with Extra Principal</h1>
+            <div id="dynamic-owner-finance-extra-principal-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Amortization Tab -->
+        <div id="amortization-tab" class="tab-pane">
+            <h1>Amortization</h1>
+            <div id="dynamic-amortization-form">
+                <!-- Dynamic form will be generated here -->
+            </div>
+            <div id="loan-selection-container">
+                <!-- Loan selection buttons will be generated here -->
+            </div>
+            <div id="amortization-tables-container">
+                <!-- Amortization tables will be generated here -->
+            </div>
+            <div id="export-buttons-container" class="export-buttons">
+                <!-- Export buttons will be generated here -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/script.js?v=9"></script>
+</body>
+</html>
+
